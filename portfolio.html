@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ifra Malik — Portfolio</title>
+
+  <!-- Bootstrap 5 CSS only (no JS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/portfolio.css">
+
+  <!-- SEO / Accessibility -->
+  <meta name="description" content="Portfolio of Tayyab - Home, About, Skills, Projects & Contact">
+</head>
+<body>
+  <!-- Header with navbar -->
+  <header class="site-header">
+    <nav class="container navbar-custom" aria-label="Primary navigation">
+      <div class="brand">
+        <a href="#home" class="brand-link">Ifra Malik</a>
+      </div>
+
+      <!-- CSS-only responsive nav (stacks on small screens) -->
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-5 text-center text-md-start">
+            <!-- Replace hero.jpg with your image in images folder -->
+            <img src="images/img1.png" alt="Ifra photo" class="hero-photo mb-3">
+          </div>
+
+          <div class="col-md-7">
+            <h1 class="display-5">Assalamualaikum — I'm <span class="text-primary">Ifra Malik</span></h1>
+            <p class="lead">Front-end enthusiast. I build clean, responsive websites using Bootstrap & custom CSS — no JavaScript required.</p>
+            <p>
+              <a class="btn btn-primary me-2" href="#projects">View Projects</a>
+              <a class="btn btn-outline-primary" href="#contact">Contact Me</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <header class="section-header mb-4">
+          <h2>About Me</h2>
+        </header>
+        <div class="row">
+          <div class="col-lg-6">
+            <p>
+              Main ek web designer/developer hoon jo simple aur beautiful UI banana pasand karta hai.
+              Mera focus accessibility, responsive layouts aur clean code pe hota hai.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <ul class="about-list">
+              <li><strong>Location:</strong> Pakistan</li>
+              <li><strong>Experience:</strong> Learning and building small projects</li>
+              <li><strong>Tools:</strong> Bootstrap 5, HTML5, CSS3</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 skills-section">
+
+      <div class="container">
+        <header class="section-header mb-4">
+          <h2>Skills</h2>
+          <p class="text">Minimum 6 skills shown with progress bars</p>
+        </header>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <!-- Skill 1 -->
+            <div class="skill">
+              <div class="d-flex justify-content-between">
+                <div>HTML5</div>
+                <div>90%</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="HTML skill">
+                <div class="progress-bar" style="width:90%"> </div>
+              </div>
+            </div>
+
+            <!-- Skill 2 -->
+            <div class="skill mt-3">
+              <div class="d-flex justify-content-between">
+                <div>CSS3</div>
+                <div>85%</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="CSS skill">
+                <div class="progress-bar" style="width:85%"> </div>
+              </div>
+            </div>
+
+            <!-- Skill 3 -->
+            <div class="skill mt-3">
+              <div class="d-flex justify-content-between">
+                <div>Bootstrap</div>
+                <div>88%</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Bootstrap skill">
+                <div class="progress-bar" style="width:88%"> </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <!-- Skill 4 -->
+            <div class="skill">
+              <div class="d-flex justify-content-between">
+                <div>Responsive Design</div>
+                <div>90%</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Responsive skill">
+                <div class="progress-bar" style="width:90%"> </div>
+              </div>
+            </div>
+
+            <!-- Skill 5 -->
+            <div class="skill mt-3">
+              <div class="d-flex justify-content-between">
+                <div>UI Design</div>
+                <div>80%</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="UI skill">
+                <div class="progress-bar" style="width:80%"> </div>
+              </div>
+            </div>
+
+            <!-- Skill 6 -->
+            <div class="skill mt-3">
+              <div class="d-flex justify-content-between">
+                <div>Accessibility</div>
+                <div>70%</div>
+              </div>
+              <div class="progress" role="progressbar" aria-label="Accessibility skill">
+                <div class="progress-bar" style="width:70%"> </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <header class="section-header mb-4">
+          <h2>Projects & Hobbies</h2>
+          <p class="text-muted">3–4 cards with images and description</p>
+        </header>
+
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card project-card h-100">
+              <img src="images/img2.png" class="card-img-top" alt="Project 1 image">
+              <div class="card-body">
+                <h5 class="card-title">Project One</h5>
+                <p class="card-text">A responsive portfolio layout made with Bootstrap and custom CSS.</p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-sm btn-outline-primary">View</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card project-card h-100">
+              <img src="images/img3.png" class="card-img-top" alt="Project 2 image">
+              <div class="card-body">
+                <h5 class="card-title">Project Two</h5>
+                <p class="card-text">Landing page for a fictional product — clean UI & accessible markup.</p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-sm btn-outline-primary">View</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card project-card h-100">
+              <img src="images/img4.png" class="card-img-top" alt="Project 3 image">
+              <div class="card-body">
+                <h5 class="card-title">Hobby — Photography</h5>
+                <p class="card-text">Collection of photos & editing practice (images included in folder).</p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-sm btn-outline-primary">View</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3">
+            <article class="card project-card h-100">
+              <img src="images/img5.png" class="card-img-top" alt="Project 4 image">
+              <div class="card-body">
+                <h5 class="card-title">Mini App Mockup</h5>
+                <p class="card-text">Design mockup for a small app, created with pure HTML/CSS.</p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-sm btn-outline-primary">View</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 contact-section">
+
+      <div class="container">
+        <header class="section-header mb-4">
+          <h2>Contact</h2>
+          <p class="text">Simple contact form (mailto submission — no backend required)</p>
+        </header>
+
+        <div class="row">
+          <div class="col-md-8">
+            <!-- Using mailto in action to avoid backend / JS -->
+            <form class="contact-form" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input id="name" name="Name" type="text" class="form-control" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input id="email" name="Email" type="email" class="form-control" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="Message" rows="5" class="form-control" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn btn-outline-secondary ms-2">Cancel</button>
+            </form>
+          </div>
+
+          <div class="col-md-4">
+            <div class="contact-info p-3">
+              <h5>Get in touch</h5>
+              <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+              <p>Phone: +92 300 1234567</p>
+              <p>Location: Pakistan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer py-3">
+    <div class="container text-center small">
+      <p class="mb-0">© <span id="year">2025</span> Tayyab — Built with Bootstrap CSS + custom CSS (No JS)</p>
+    </div>
+  </footer>
+
+  <!-- No JavaScript included as requested -->
+</body>
+</html>
